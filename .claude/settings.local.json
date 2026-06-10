@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "PowerShell(Remove-Item \"C:\\\\Users\\\\hp\\\\naukri-clone\\\\src\\\\HomePage.jsx\" -Confirm:$false)",
+      "PowerShell(Remove-Item \"C:\\\\Users\\\\hp\\\\naukri-clone\\\\src\\\\JobSearchPage.jsx\" -Confirm:$false)",
+      "PowerShell(Remove-Item \"C:\\\\Users\\\\hp\\\\naukri-clone\\\\src\\\\App.css\" -Confirm:$false)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:5174\" -UseBasicParsing -TimeoutSec 5; \"Status: $\\($r.StatusCode\\) | Length: $\\($r.Content.Length\\) chars\" } catch { \"Error: $_\" })",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:5174\" -UseBasicParsing -TimeoutSec 5; $r.Content)",
+      "Bash(npm run *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s http://localhost:5174/)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:5174/\" -UseBasicParsing -TimeoutSec 10; $r.StatusCode; $r.Content.Substring\\(0, [Math]::Min\\(600, $r.Content.Length\\)\\) } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "Bash(timeout 25 npx vite build)"
+    ]
+  }
+}
